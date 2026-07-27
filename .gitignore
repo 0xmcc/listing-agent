@@ -1,0 +1,11 @@
+# Your real data — keep it out of your (public) fork.
+data/items.json
+data/photos/*
+!data/photos/.gitkeep
+
+# The tracker can accumulate buyer names / inquiries. If yours does, uncomment:
+# data/tracker.md
+
+# OS / editor noise
+.DS_Store
+*.swp

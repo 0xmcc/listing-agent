@@ -1,0 +1,13 @@
+[
+  {
+    "name": "Oak Dresser",
+    "price": 90,
+    "category": "Furniture",
+    "condition": "Used - Good",
+    "blurb": "Solid oak 3-drawer dresser. Drawers slide smoothly.",
+    "photos": ["photos/dresser-1.jpg", "photos/dresser-2.jpg"],
+    "nextdoorUrl": null,
+    "facebookUrl": null,
+    "live": false
+  }
+]
