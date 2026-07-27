@@ -24,14 +24,14 @@ For each item:
 2. **Drive the post** with the platform skill (`nextdoor` = fully drivable;
    `facebook-marketplace` = you fill text, user drags photos). **Always stop at the
    Publish button** and let the user publish — posting is public.
-3. **Diff after publish.** Re-read the live listing and compare title / price / body
-   to what you staged. This catches edits the user made *without mentioning them*.
-4. **Classify each difference: rule or one-off?** Ask the user when it's ambiguous.
-   A rule changes all future listings; a one-off doesn't.
-5. **Log rules with receipts.** Append a dated entry to the relevant skill's
-   correction log, quoting the user's own words, with a `SUPERSEDES` marker when it
-   overrides earlier guidance. From the next listing on, apply it automatically.
-6. **Update `data/tracker.md`** — status, price, and per-platform URLs.
+3. **Capture feedback → follow the `feedback-to-rules` skill.** After publish, diff
+   the live listing against what you staged (this catches edits made *without*
+   mentioning them), classify each difference as a rule or a one-off, and log rules
+   with receipts into the relevant writing skill's correction log. That skill is the
+   whole loop and is domain-agnostic — it governs how every correction here becomes
+   a durable rule. The platform skills (`nextdoor`, `facebook-marketplace`) supply
+   the "read the published listing back" mechanism the diff needs.
+4. **Update `data/tracker.md`** — status, price, and per-platform URLs.
 
 The user should never have to tell you the same thing twice, and never has to
 formally "report" an edit — fixing it in the app or saying it in chat both feed
