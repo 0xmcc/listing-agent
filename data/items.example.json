@@ -9,5 +9,16 @@
     "nextdoorUrl": null,
     "facebookUrl": null,
     "live": false
+  },
+  {
+    "name": "Full Mattress",
+    "price": 70,
+    "category": "Home",
+    "condition": "Used - Good",
+    "blurb": "Full size, from a smoke-free home. [CONFIRM: brand and age?]",
+    "photos": ["photos/mattress-1.jpg"],
+    "nextdoorUrl": null,
+    "facebookUrl": null,
+    "live": false
   }
 ]
